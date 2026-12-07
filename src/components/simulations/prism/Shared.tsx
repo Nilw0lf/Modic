@@ -68,6 +68,8 @@ export function Plot({
   maxX = 1,
   minY = 0,
   maxY = 1,
+  discretePoint,
+  referencePoint,
 }: {
   series: { name: string; points: [number, number][] }[];
   xLabel: string;
@@ -76,6 +78,8 @@ export function Plot({
   maxX?: number;
   minY?: number;
   maxY?: number;
+  discretePoint?: [number, number];
+  referencePoint?: [number, number];
 }) {
   const x = (n: number) =>
       65 + ((n - minX) / Math.max(1e-9, maxX - minX)) * 500,
@@ -100,7 +104,7 @@ export function Plot({
               stroke="var(--border)"
             />
             <text x="56" y={y(minY + f * (maxY - minY)) + 5} textAnchor="end">
-              {Number((minY + f * (maxY - minY)).toFixed(2))}
+              {Number((minY + f * (maxY - minY)).toPrecision(4))}
             </text>
             <text x={x(minX + f * (maxX - minX))} y="305" textAnchor="middle">
               {Number((minX + f * (maxX - minX)).toFixed(2))}
@@ -132,8 +136,29 @@ export function Plot({
         <text x="235" y="337">
           {xLabel} →
         </text>
+        {referencePoint && (
+          <circle
+            cx={x(referencePoint[0])}
+            cy={y(referencePoint[1])}
+            r="6"
+            fill="var(--background)"
+            stroke="var(--foreground)"
+            strokeWidth="2"
+          />
+        )}
+        {discretePoint && (
+          <circle
+            cx={x(discretePoint[0])}
+            cy={y(discretePoint[1])}
+            r="6"
+            fill="var(--foreground)"
+            stroke="var(--background)"
+            strokeWidth="2"
+          />
+        )}
       </svg>
       <figcaption>
+        {referencePoint && <span>Open marker: pinned result</span>}
         {series.map((s, i) => (
           <span className="prism-plot-key" key={s.name}>
             <svg viewBox="0 0 34 12" aria-hidden="true">

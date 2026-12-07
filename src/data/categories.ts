@@ -1,6 +1,34 @@
 import { categorySchema } from "@/types/catalog";
 export const categories = categorySchema.array().parse([
   {
+    id: "chemistry",
+    slug: "chemistry-and-materials",
+    name: "Chemistry & Materials",
+    description:
+      "Explore molecular concentrations, reaction rates, solutions and chemical equilibrium.",
+  },
+  {
+    id: "astronomy",
+    slug: "astronomy-and-space",
+    name: "Astronomy & Space",
+    description:
+      "Infer orbital periods, planet sizes and distances from simple physical measurements.",
+  },
+  {
+    id: "earth",
+    slug: "earth-and-water-science",
+    name: "Earth & Water Science",
+    description:
+      "Trace rain, water storage, atmospheric differences and energy across natural systems.",
+  },
+  {
+    id: "linguistics",
+    slug: "linguistics-and-language",
+    name: "Linguistics & Language",
+    description:
+      "Explore text, vocabulary, language probabilities and the cost of transforming a sequence.",
+  },
+  {
     id: "creativity",
     slug: "creativity-and-problem-solving",
     name: "Creativity & Problem Solving",

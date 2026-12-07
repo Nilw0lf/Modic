@@ -11,6 +11,7 @@ import { depthEntries, depthThinkers } from "./depth-expansion";
 import { horizonEntries, horizonThinkers } from "./horizons-expansion";
 import { mosaicEntries, mosaicThinkers } from "./mosaic-expansion";
 import { prismEntries } from "./prism-expansion";
+import { labEntries } from "./atlas-labs";
 import { prismThinkers } from "./prism-thinkers";
 
 export type Control = {
@@ -673,6 +674,7 @@ export const catalogExperiments = [
   ...horizonEntries,
   ...mosaicEntries,
   ...prismEntries,
+  ...labEntries,
 ];
 export const expansionEffects: Effect[] = catalogExperiments.map((e) => ({
   id: e.id,

@@ -22,11 +22,11 @@ describe("Insights editorial collection", () => {
     ).toContain("naval-ravikant-wealth-specific-knowledge-leverage");
     expect(insightsForEffect("not-an-effect")).toEqual([]);
   });
-  it("publishes sixty-two substantial, distinct practical guides", () => {
-    expect(insights).toHaveLength(62);
-    expect(new Set(insights.map((post) => post.slug)).size).toBe(62);
-    expect(new Set(insights.map((post) => post.intro)).size).toBe(62);
-    expect(new Set(insights.map((post) => post.reflection)).size).toBe(62);
+  it("publishes eighty-two substantial, distinct practical guides", () => {
+    expect(insights).toHaveLength(82);
+    expect(new Set(insights.map((post) => post.slug)).size).toBe(82);
+    expect(new Set(insights.map((post) => post.intro)).size).toBe(82);
+    expect(new Set(insights.map((post) => post.reflection)).size).toBe(82);
     for (const post of insights) {
       expect(post.slug).toMatch(/^[a-z0-9-]+$/);
       const text = JSON.stringify(post.sections).replace(/https?:[^\s"]+/g, "");

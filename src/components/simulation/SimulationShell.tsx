@@ -8,14 +8,14 @@ export function SimulationShell({
   children: ReactNode;
   actions: ReactNode;
   label?: string;
-  number?: string;
+  number?: string | null;
 }) {
   return (
     <section className="simulation-shell" aria-label={label}>
       <div className="simulation-toolbar">
         <div>
           <span className="live-dot" /> INTERACTIVE EXPERIMENT{" "}
-          <span className="experiment-number">/ {number}</span>
+          {number && <span className="experiment-number">/ {number}</span>}
         </div>
         <div className="simulation-actions">{actions}</div>
       </div>

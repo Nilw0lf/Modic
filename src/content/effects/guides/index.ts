@@ -13,8 +13,10 @@ import { depthGuides } from "./depth";
 import { horizonGuides } from "./horizons";
 import { mosaicGuides } from "./mosaic";
 import { prismGuides } from "./prism";
+import { labGuides } from "@/data/atlas-labs";
 
 export const readerGuides: Record<string, ReaderGuide> = {
+  ...labGuides,
   ...prismGuides,
   ...mosaicGuides,
   ...horizonGuides,

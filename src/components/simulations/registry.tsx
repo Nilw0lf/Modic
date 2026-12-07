@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic";
 import type { ComponentType } from "react";
+import { atlasLabSimulations } from "./atlas-lab-registry";
 import { prismEntries } from "@/data/prism-expansion";
 const PrismExperiment = dynamic(() => import("./prism/PrismExperiment"));
 import { mosaicEntries } from "@/data/mosaic-expansion";
@@ -68,6 +69,7 @@ const EverydayExperiment = dynamic(
   },
 );
 export const simulations: Record<string, ComponentType> = {
+  ...atlasLabSimulations,
   ...Object.fromEntries(
     prismEntries.map((entry) => [
       entry.id,

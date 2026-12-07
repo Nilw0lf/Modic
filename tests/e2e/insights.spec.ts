@@ -8,7 +8,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
     "Make sense",
   );
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    62,
+    82,
   );
   await page.getByRole("button", { name: "Learning", exact: true }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(2);
@@ -19,7 +19,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
   await expect(page.getByRole("status")).toHaveText("0 articles");
   await page.getByRole("button", { name: "Reset filters" }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    62,
+    82,
   );
   await page
     .getByRole("searchbox", { name: "Search Insights" })
@@ -36,6 +36,26 @@ test("Insights library filters, searches, resets, and opens an article", async (
 });
 
 for (const slug of [
+  "pendulum-spring-circular-motion-compare",
+  "rc-time-constant-transformer-heat-transfer",
+  "pressure-flow-reynolds-number-pipe-models",
+  "lens-equation-diffraction-polarization-resolution",
+  "chemistry-equilibrium-rates-beer-lambert-henry",
+  "astronomy-distance-parallax-transits-kepler",
+  "runoff-volume-peak-discharge-residence-time",
+  "air-temperature-pressure-humidity-surface-energy",
+  "mendelian-inheritance-linkage-incomplete-dominance",
+  "ecosystem-energy-transfer-decomposition-biodiversity",
+  "hypergeometric-negative-binomial-probability-bounds",
+  "cohens-kappa-kaplan-meier-measurement-uncertainty",
+  "hash-load-factor-cache-hit-rate-amortized-cost",
+  "jaccard-cosine-tfidf-mrr-ndcg-search",
+  "network-density-clustering-betweenness-diameter",
+  "type-token-ratio-edit-distance-language-perplexity",
+  "price-elasticity-ceilings-markups-market-response",
+  "bond-yield-option-delta-futures-basis-operating-leverage",
+  "bottleneck-throughput-yield-safety-stock-operations",
+  "approval-borda-score-voting-supermajority",
   "doppler-effect-frequency-vs-intensity",
   "ohms-law-vs-kirchhoffs-laws",
   "island-biogeography-vs-metapopulations",
@@ -153,7 +173,7 @@ test("article text and links are present without JavaScript", async ({
   ).toHaveCount(2);
   await page.goto("/insights");
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    62,
+    82,
   );
   await context.close();
 });
