@@ -3,6 +3,7 @@ import { everydayDecisions } from "./everyday-decisions";
 import { uncertainty } from "./uncertainty";
 import type { Insight } from "./types";
 import { labInsights } from "./labs";
+import { decemberInsights } from "./december";
 import { financeAndThinking } from "./finance-and-thinking";
 import { philosophyAndLife } from "./philosophy-and-life";
 import { deeperModels } from "./deeper-models";
@@ -21,6 +22,7 @@ import { prismEconomy } from "./prism-economy";
 import { prismSociety } from "./prism-society";
 
 export const insights: Insight[] = [
+  ...decemberInsights,
   ...labInsights,
   ...prismNature,
   ...prismEvidence,

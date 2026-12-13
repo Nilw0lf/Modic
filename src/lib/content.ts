@@ -8,6 +8,7 @@ import { expansionArticles } from "@/data/expansion";
 import { readerGuides } from "@/content/effects/guides";
 import { readerGuideSchema } from "@/content/effects/guides/types";
 import { additionalReadings } from "@/content/effects/guides/readings";
+import { wattsReadings } from "@/content/effects/guides/watts";
 export const articleSchema = z.object({
   readerGuide: readerGuideSchema,
   whatToNotice: z.string().optional(),
@@ -53,6 +54,7 @@ export function getArticle(slug: string): Article {
       [
         ...(article.readingLinks ?? []),
         ...(additionalReadings[slug] ?? []),
+        ...(wattsReadings[slug] ?? []),
       ].map((reading) => [reading.url, reading]),
     ).values(),
   ];

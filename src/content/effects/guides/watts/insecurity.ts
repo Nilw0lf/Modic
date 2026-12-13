@@ -1,0 +1,158 @@
+import { wattsExercise } from "@/lib/watts-exercise";
+export const sources = [
+  {
+    title: "Alan Watts, The Wisdom of Insecurity",
+    url: "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/",
+  },
+  {
+    title: "Alan Watts Organization, Books and Articles",
+    url: "https://alanwatts.org/books-articles",
+  },
+];
+export const context = {
+  title: "Alan Watts on insecurity and effort",
+  description:
+    "Compare forced states, uncertain plans and attention to ordinary activity.",
+};
+export const exercises = [
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-backwards-law",
+    "Alan Watts and the Backwards Law",
+    "Watts’s law of reversed effort describes situations where directly trying to compel a state can reinforce the very obstacle to it.",
+    "In The Wisdom of Insecurity Watts treats some forms of striving as self-defeating because constant checking keeps attention on the absence of what is sought.",
+    "A musician wants to play with ease and rates every phrase for how relaxed it felt while playing.",
+    [
+      "Make another check",
+      "You gain an immediate rating but occupy part of the attention needed to hear the phrase.",
+      "Give attention to the rhythm",
+      "You still practice deliberately, but you move the success check outside the phrase itself.",
+    ],
+    "The player can prepare rhythm and fingering before playing, then record the performance for review later.",
+    "The reversal concerns the placement of the control effort. It leaves room for preparation and later feedback, which would not serve the same role as constant self-inspection.",
+    "This thought experiment illustrates a conditional pattern and gives no clinical or general performance claim.",
+    "Move evaluation outside a musical phrase",
+    [
+      "Trying harder is always self-defeating.",
+      "Watts distinguishes the kind of effort that sustains an obstacle from ordinary effort that helps complete a task.",
+    ],
+    [
+      "What common name should I look for in Watts’s work?",
+      "The idea is discussed as the law of reversed effort. Backwards law is a common label for that theme.",
+    ],
+    "Where in your own practice would a carefully timed check help more than a constant one?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-wisdom-of-insecurity",
+    "The Wisdom of Insecurity",
+    "Watts’s wisdom of insecurity is the claim that demanding complete psychological certainty can make changing life harder to encounter directly.",
+    "Actual safeguards can address some risks, while a demand for guaranteed outcomes can move the stopping rule beyond anything that new information could satisfy.",
+    "A group chooses an outdoor venue. It has a second indoor option, but one member wants another forecast before inviting friends.",
+    [
+      "Wait for complete certainty",
+      "Another forecast can update the chance of rain, but it cannot give the proposed guarantee.",
+      "Choose with a fallback",
+      "The group sends an invitation with an agreed move indoors if needed.",
+    ],
+    "The indoor venue stays available only until the evening before the event. A delay now also risks losing the fallback.",
+    "Distinguish reducing avoidable uncertainty from making action conditional on removing all uncertainty. The practical fallback still matters to the choice.",
+    "The fictional forecast contains no measured probabilities and the choice is a philosophical comparison.",
+    "Set a stopping rule for checking the forecast",
+    [
+      "Accepting insecurity means ignoring known risks.",
+      "A practical safeguard answers a concrete danger. Watts questions treating certainty itself as a condition for living.",
+    ],
+    [
+      "How is the activity different from a rule for deciding under risk?",
+      "It identifies an impossible certainty threshold in the scenario. It does not estimate probabilities or choose a universal threshold.",
+    ],
+    "What evidence would make a further check worth its cost?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-present-moment",
+    "Alan Watts on Living in the Present",
+    "Watts’s account of presence treats remembering and anticipating as activities taking place now, alongside current sensation and action.",
+    "A thought about a later event can inform the present without replacing attention to the activity currently under way.",
+    "You meet a friend for a walk and keep mentally reviewing what you want to say on a call tomorrow.",
+    [
+      "Finish planning the call in your head",
+      "You have a fuller script, but you miss the question your friend just asked.",
+      "Make one note and return to the walk",
+      "The note preserves the question for tomorrow and frees you to answer the friend now.",
+    ],
+    "Your friend is willing to help plan the call after the walk. The future concern still has a place in this meeting.",
+    "The distinction is how anticipation functions within the current activity. Presence leaves room for deliberate planning and remembering.",
+    "The activity interprets a philosophical idea and does not measure attention, mental health or time perception.",
+    "Give future planning a time of its own",
+    [
+      "Living in the present means never thinking about the future.",
+      "Planning is something one can attend to now. The question is whether it serves the present situation or takes over it.",
+    ],
+    [
+      "Can remembering be compatible with presence?",
+      "Yes. Remembering can be the activity someone is consciously doing, such as recalling a shared event with a friend.",
+    ],
+    "Which future thought would improve this current conversation, and which could wait?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-self-improvement-paradox",
+    "Alan Watts on the Self-Improvement Paradox",
+    "Watts questions self-improvement projects in which the part demanding approval becomes the sole judge of whether approval was finally earned.",
+    "A self-referential standard can shift after each success. A concrete skill criterion gives evidence without requiring a final verdict on the whole person.",
+    "A beginner says a painting will be finished when it proves they are a real artist.",
+    [
+      "Make the painting prove your identity",
+      "Any defect can reopen the broad verdict, even when you meet the original assignment.",
+      "Choose a concrete painting exercise",
+      "You decide whether the foreground is distinguishable and can test it with a viewer.",
+    ],
+    "The reviewer likes the value contrast but notices weak composition. The two judgments answer different questions.",
+    "Keep capacity to learn a skill while dropping the demand that one result settle identity. The exercise separates choices about the painting from choices about self-description.",
+    "This is a conceptual scenario and does not offer treatment or a measure of self-esteem.",
+    "Separate a painting criterion from an identity verdict",
+    [
+      "Watts is telling people never to learn or improve.",
+      "Changing a particular skill is distinct from trying to secure a permanently acceptable identity through evaluation.",
+    ],
+    [
+      "What would an external criterion help with?",
+      "Specific feedback can guide action without resetting a limitless identity test after every attempt.",
+    ],
+    "Which goal would remain useful even if it could never prove who you are?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-seeking-happiness",
+    "Alan Watts on Seeking Happiness",
+    "Watts treats enjoyment as hard to secure when evaluation of future satisfaction replaces participation in an activity.",
+    "Under a purely instrumental frame, each current action can feel like a cost to justify later. Experiencing part of the activity can supply a different reason to do it.",
+    "Two people spend an hour cooking together and consider whether success means perfect photographs or a pleasant shared meal.",
+    [
+      "Optimize the photo before eating",
+      "You improve the visual presentation, but the food cools and conversation pauses.",
+      "Set a photo time and sit down together",
+      "You can still record the dish while protecting time for the meal itself.",
+    ],
+    "One participant loves food photography and another mainly wants conversation. A shared pace makes both purposes visible.",
+    "The question concerns a hierarchy of aims. It does not assume external goals are worthless or that enjoyment can be summoned on demand.",
+    "Read the exercise as a philosophical comparison of aims, not an intervention or advice about happiness.",
+    "Compare two purposes for a shared meal",
+    [
+      "Any deliberate goal rules out enjoyment.",
+      "An activity can serve a later goal and still be enjoyable. The tension arises when monitoring the goal displaces participation.",
+    ],
+    [
+      "Is enjoyment an outcome the exercise scores?",
+      "No. It compares what two choices make room for, with no claimed measurement of anyone’s enjoyment.",
+    ],
+    "What would you protect in the activity if no one ever saw its result?",
+  ),
+];

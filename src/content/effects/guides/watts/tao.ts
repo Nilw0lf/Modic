@@ -1,0 +1,161 @@
+import { wattsExercise } from "@/lib/watts-exercise";
+export const sources = [
+  {
+    title: "Alan Watts with Al Chung-liang Huang, Tao: The Watercourse Way",
+    url: "https://www.penguinrandomhouse.com/books/187464/tao-by-alan-watts/",
+  },
+  {
+    title: "Stanford Encyclopedia of Philosophy, Daoism",
+    url: "https://plato.stanford.edu/entries/daoism/",
+  },
+];
+export const context = {
+  title: "Alan Watts, Daoism and working with conditions",
+  description:
+    "Read wu wei, ziran, water, useful space and the Huainanzi horse parable in context.",
+};
+export const exercises = [
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-wu-wei",
+    "Alan Watts on Wu Wei",
+    "Wu wei is a classical Chinese idea often rendered as nonaction or non-forcing. Watts presents it as action responsive to the situation without needless interference.",
+    "Efficiency in the illustrative case comes from noticing a structure already present. Classical Daoist readings give the concept wider practical and political meanings.",
+    "A gardener notices that a narrow strip next to the beds absorbs the most stormwater.",
+    [
+      "Force the water across compacted soil",
+      "The proposed channel runs uphill relative to the observed slope, so it needs a pump or a redesigned contour.",
+      "Use the slope and permeable strip",
+      "The route accepts the existing gradient and puts a small intervention where it can work.",
+    ],
+    "An underground cable prevents digging through one corner. The responsive route still needs planning and a deliberate boundary.",
+    "The contrast is between forcing an unsuitable route and using attention to locate a workable one. Intervention can be part of wu wei as Watts presents it.",
+    "This is a reading exercise on a Daoist idea Watts interpreted, not a universal rule for action or landscape design.",
+    "Choose how to route water around a bed",
+    [
+      "Wu wei says to stand still and let every problem solve itself.",
+      "A response can be active and skillful. The question is which forcing is unnecessary in the situation.",
+    ],
+    [
+      "Did Watts originate wu wei?",
+      "No. It appears in classical Chinese sources, including the Laozi, centuries before his interpretation.",
+    ],
+    "Which deliberate action might reduce the need for repeated correction?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-watercourse-way",
+    "Alan Watts’s Watercourse Way",
+    "Watts and Al Chung-liang Huang use flowing water to explain a way of moving with the grain and contours of circumstances.",
+    "The image emphasizes routes made available by conditions. Comparing a blocked short route and a curved open route makes the difference practical.",
+    "A low channel carries water around a large stone. Moving the stone would give a straighter route, but both alternatives reach the same basin.",
+    [
+      "Straighten the route",
+      "The route is easier to draw and harder to build because it requires moving a major obstruction.",
+      "Follow the existing curve",
+      "You arrive at the basin by using the route the terrain already allows.",
+    ],
+    "A second basin is added uphill. The old watercourse cannot reach that new goal by gravity alone.",
+    "Working with conditions still requires inspecting whether those conditions serve a real aim. The metaphor does not make every existing path suitable.",
+    "This illustrative case is not an empirical hydraulics simulation or a substitute for Daoist source texts.",
+    "Pick a route that actually reaches its basin",
+    [
+      "Following the watercourse guarantees success at any destination.",
+      "A contour can make some aims reachable and others unavailable. The task may need different means or a revised aim.",
+    ],
+    [
+      "Why discuss Huang alongside Watts?",
+      "Huang collaborated on Tao: The Watercourse Way and completed the project after Watts’s death, so it is useful to credit that collaboration.",
+    ],
+    "Where could a less direct route work better because it fits the situation?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-ziran",
+    "Alan Watts on Ziran and Spontaneity",
+    "Ziran is often translated as naturalness or self-so. In Watts’s Daoist interpretation it points toward patterns arising through their own conditions.",
+    "Cultivating conditions can shape a result without spelling out each movement. The gardener can support growth without directing every leaf.",
+    "Two people arrange a window garden. One wants each new leaf to appear in a pre-drawn direction.",
+    [
+      "Assign each leaf a target",
+      "The sketch can organize hopes, but the plan gives no feasible way to direct every growing part.",
+      "Change light and support",
+      "You change conditions that influence growth while allowing the pattern to develop.",
+    ],
+    "The plant begins leaning into a shaded aisle. A stake can keep the aisle open without specifying its entire shape.",
+    "Conditions and constraints can support spontaneous organization. The contrast here is between cultivating conditions and dictating every particular.",
+    "The growth example is an analogy. It does not equate plant behavior with moral guidance.",
+    "Plan the conditions for an unplanned shape",
+    [
+      "Spontaneity requires removing all habits, supports or constraints.",
+      "A recognizable pattern can arise through well-chosen conditions. Naturalness is not a directive to maximize randomness.",
+    ],
+    [
+      "Is ziran just a translation of modern environmental nature?",
+      "Its classical meaning also concerns being so of itself. Interpreters disagree over how broadly to apply it.",
+    ],
+    "What can you prepare while leaving the way it unfolds open?",
+  ),
+  wattsExercise(
+    sources[0],
+    sources[1],
+    "alan-watts-useful-emptiness",
+    "Alan Watts and Useful Emptiness",
+    "Useful emptiness refers to the way an opening, hollow or available interval can make an object or practice usable.",
+    "A container depends on its walls and the interior the walls bound. The analogy comes from the Daoist treatment of presence and absence and appears in Watts’s exposition.",
+    "A designer packs a room with storage to make every square metre useful, then tests bringing in a chair.",
+    [
+      "Fill the remaining opening",
+      "Additional shelves create storage while removing the space needed to enter and use it.",
+      "Leave a clear opening",
+      "The empty area gives up storage capacity and supplies access to what remains.",
+    ],
+    "The room will also host conversations. Clearance now enables movement and a second activity, not just storage access.",
+    "Capacity depends on the functions supported by occupied and open areas. The best amount of space depends on the intended use.",
+    "The exercise interprets a philosophical image, with no claim that emptiness is always beneficial.",
+    "Try adding storage without removing access",
+    [
+      "Only the material parts of an object contribute to its function.",
+      "Gaps, cavities and clearances can enable interaction while material elements hold their shape.",
+    ],
+    [
+      "Does this mean a completely empty room is always best?",
+      "No. Useful absence is relative to a purpose and to the structures with which it works.",
+    ],
+    "What apparently unused space makes another part of your system work?",
+  ),
+  wattsExercise(
+    sources[0],
+    {
+      title: "The Old Man at the Frontier Loses His Horse, from the Huainanzi",
+      url: "https://cs235-fall2024-77b6fa.gitlab.io/Chin303_textBooklet-bookmarked.pdf#page=64",
+    },
+    "alan-watts-chinese-farmer-parable",
+    "Alan Watts and the Chinese Farmer Parable",
+    "The Chinese farmer story, often retold by Watts, illustrates caution about judging an event before its wider consequences are known.",
+    "A sequence can overturn an early judgment as new information changes available options. The older story is commonly linked to the frontier horse tale in the Huainanzi.",
+    "A farmer loses the only horse and neighbors want an immediate label for their fortune.",
+    [
+      "Give a final negative verdict now",
+      "You recognize the immediate cost but commit to a whole-story judgment from one stage.",
+      "Name the loss and keep the wider verdict open",
+      "You can address the practical loss while allowing later consequences to matter.",
+    ],
+    "The horse returns with another horse. A benefit enters the story without erasing the disruption the farmer initially faced.",
+    "The anecdote distinguishes a local consequence from knowledge of the entire unfolding sequence. It leaves room to act on the immediate facts.",
+    "This original interactive retelling gives no predictive or moral guarantee that harm leads to benefit.",
+    "Judge a horse’s loss before and after its return",
+    [
+      "The story recommends doing nothing about a current loss.",
+      "A present loss can call for action. The story questions final confidence about its longer sequence of consequences.",
+    ],
+    [
+      "Is the horse story an invention of Alan Watts?",
+      "No. He was a modern interpreter and reteller of a much older Chinese story widely associated with the Huainanzi.",
+    ],
+    "Which judgment could you make provisionally without withholding necessary action?",
+  ),
+];

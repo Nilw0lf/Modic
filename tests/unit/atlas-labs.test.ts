@@ -23,7 +23,44 @@ import { labEntries, labCollections, labGuides } from "@/data/atlas-labs";
 import { insightsForEffect } from "@/content/insights";
 import { labResults } from "@/lib/simulations/atlas-labs";
 
+import { models as calculus } from "@/lib/simulations/lab-models/calculus";
+import { models as signals } from "@/lib/simulations/lab-models/signals";
+import { models as structures } from "@/lib/simulations/lab-models/structures";
+import { models as thermal } from "@/lib/simulations/lab-models/thermal";
+import { models as geology } from "@/lib/simulations/lab-models/geology";
+import { models as oceans } from "@/lib/simulations/lab-models/oceans";
+import { models as orbital } from "@/lib/simulations/lab-models/orbital";
+import { models as chemstates } from "@/lib/simulations/lab-models/chemstates";
+import { models as statistics } from "@/lib/simulations/lab-models/statistics";
+import { models as modelevaluation } from "@/lib/simulations/lab-models/model-evaluation";
+import { models as algorithms2 } from "@/lib/simulations/lab-models/algorithms2";
+import { models as macro2 } from "@/lib/simulations/lab-models/macro2";
+import { models as bonds2 } from "@/lib/simulations/lab-models/bonds2";
+import { models as grid } from "@/lib/simulations/lab-models/grid";
+import { models as demography } from "@/lib/simulations/lab-models/demography";
+import { models as music } from "@/lib/simulations/lab-models/music";
+import {
+  wattsExercises,
+  wattsCollections,
+  wattsGuides,
+} from "@/content/effects/guides/watts";
 const models = {
+  ...calculus,
+  ...signals,
+  ...structures,
+  ...thermal,
+  ...geology,
+  ...oceans,
+  ...orbital,
+  ...chemstates,
+  ...statistics,
+  ...modelevaluation,
+  ...algorithms2,
+  ...macro2,
+  ...bonds2,
+  ...grid,
+  ...demography,
+  ...music,
   ...motion,
   ...electricity,
   ...fluids,
@@ -45,15 +82,26 @@ const models = {
   ...operations,
   ...voting,
 };
-describe("the 100 new interactive models", () => {
+describe("interactive quantitative models", () => {
   it("links each model and guide to a five-stop path and a companion article", () => {
     const slugs = labEntries.map((entry) => entry.id).sort();
-    expect(slugs).toHaveLength(100);
+    expect(slugs).toHaveLength(180);
     expect(Object.keys(models).sort()).toEqual(slugs);
     expect(Object.keys(labGuides).sort()).toEqual(slugs);
     expect(labCollections.flatMap((path) => path.slugs).sort()).toEqual(slugs);
     for (const slug of slugs)
       expect(insightsForEffect(slug), slug).not.toHaveLength(0);
+  });
+
+  it("links all twenty Alan Watts activities to guides, paths and articles", () => {
+    const slugs = wattsExercises.map((exercise) => exercise.id).sort();
+    expect(slugs).toHaveLength(20);
+    expect(Object.keys(wattsGuides).sort()).toEqual(slugs);
+    expect(wattsCollections.flatMap((path) => path.slugs).sort()).toEqual(
+      slugs,
+    );
+    for (const slug of slugs)
+      expect(insightsForEffect(slug), slug).toHaveLength(1);
   });
 
   it("returns finite metrics anywhere on the advertised input grids", () => {

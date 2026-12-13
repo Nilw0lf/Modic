@@ -1,9 +1,11 @@
 import { catalogExperiments } from "./expansion";
 import { prismRows } from "./prism-expansion";
 import { labCollections } from "./atlas-labs";
+import { wattsCollections } from "@/content/effects/guides/watts";
 
 export const learningCollections = [
   ...labCollections,
+  ...wattsCollections,
   ...[
     [
       "Follow light and waves",

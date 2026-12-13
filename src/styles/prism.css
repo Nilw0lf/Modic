@@ -6,6 +6,23 @@
 .prism-board > * {
   min-width: 0;
 }
+.watts-board .prism-choices button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--background);
+  border-color: var(--accent);
+  opacity: 1;
+}
+.watts-board .prism-panel > p + p {
+  margin-top: 0.8rem;
+}
+.watts-reading-paths .learning-collection-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+@media (min-width: 900px) {
+  .watts-reading-paths .learning-collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .prism-board p {
   margin: 0;
   line-height: 1.75;

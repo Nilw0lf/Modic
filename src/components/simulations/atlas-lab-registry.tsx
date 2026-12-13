@@ -2,6 +2,22 @@ import dynamic from "next/dynamic";
 import type { ComponentType } from "react";
 import { labEntries, labRoutes } from "@/data/atlas-labs";
 const boards = {
+  calculus: dynamic(() => import("./lab-boards/calculus")),
+  signals: dynamic(() => import("./lab-boards/signals")),
+  structures: dynamic(() => import("./lab-boards/structures")),
+  thermal: dynamic(() => import("./lab-boards/thermal")),
+  geology: dynamic(() => import("./lab-boards/geology")),
+  oceans: dynamic(() => import("./lab-boards/oceans")),
+  orbital: dynamic(() => import("./lab-boards/orbital")),
+  chemstates: dynamic(() => import("./lab-boards/chemstates")),
+  statistics: dynamic(() => import("./lab-boards/statistics")),
+  "model-evaluation": dynamic(() => import("./lab-boards/model-evaluation")),
+  algorithms2: dynamic(() => import("./lab-boards/algorithms2")),
+  macro2: dynamic(() => import("./lab-boards/macro2")),
+  bonds2: dynamic(() => import("./lab-boards/bonds2")),
+  grid: dynamic(() => import("./lab-boards/grid")),
+  demography: dynamic(() => import("./lab-boards/demography")),
+  music: dynamic(() => import("./lab-boards/music")),
   motion: dynamic(() => import("./lab-boards/motion")),
   electricity: dynamic(() => import("./lab-boards/electricity")),
   fluids: dynamic(() => import("./lab-boards/fluids")),

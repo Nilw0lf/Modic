@@ -12,6 +12,7 @@ import { horizonEntries, horizonThinkers } from "./horizons-expansion";
 import { mosaicEntries, mosaicThinkers } from "./mosaic-expansion";
 import { prismEntries } from "./prism-expansion";
 import { labEntries } from "./atlas-labs";
+import { wattsEntries, wattsThinker } from "@/content/effects/guides/watts";
 import { prismThinkers } from "./prism-thinkers";
 
 export type Control = {
@@ -675,6 +676,7 @@ export const catalogExperiments = [
   ...mosaicEntries,
   ...prismEntries,
   ...labEntries,
+  ...wattsEntries,
 ];
 export const expansionEffects: Effect[] = catalogExperiments.map((e) => ({
   id: e.id,
@@ -719,6 +721,7 @@ export const expansionEffects: Effect[] = catalogExperiments.map((e) => ({
 }));
 
 export const expansionThinkers: Thinker[] = [
+  wattsThinker,
   ...prismThinkers,
   ...mosaicThinkers,
   ...horizonThinkers,

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categories, categoryEffects, thinkers } from "@/lib/catalog";
 import { EffectCard } from "@/components/effects/EffectCard";
+import { WattsReadingPaths } from "@/components/effects/WattsReadingPaths";
 import { pageMetadata } from "@/lib/metadata";
 export function generateStaticParams() {
   return categories.map(({ slug }) => ({ slug }));
@@ -48,6 +49,7 @@ export default async function CategoryPage({
           {entries.filter((e) => e.status === "planned").length} planned
         </span>
       </header>
+      {category.id === "watts" && <WattsReadingPaths />}
       <div className="effect-grid">
         {entries.map((effect, index) => (
           <EffectCard key={effect.id} effect={effect} index={index} />

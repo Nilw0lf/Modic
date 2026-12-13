@@ -6,7 +6,7 @@ import { effectSchema } from "@/types/catalog";
 describe("discovery", () => {
   it("calculates all collection counts from metadata", () => {
     expect(collectionSummary(effects)).toBe(
-      "449 ideas · 441 interactive · 8 in development",
+      "549 ideas · 541 interactive · 8 in development",
     );
     expect(collectionSummary([])).toBe(
       "0 ideas · 0 interactive · 0 in development",
@@ -45,6 +45,26 @@ describe("discovery", () => {
       "non-identity-problem",
       "utility-monster",
       "new-riddle-of-induction",
+      "alan-watts-backwards-law",
+      "alan-watts-wisdom-of-insecurity",
+      "alan-watts-present-moment",
+      "alan-watts-self-improvement-paradox",
+      "alan-watts-seeking-happiness",
+      "alan-watts-skin-encapsulated-ego",
+      "alan-watts-genuine-fake",
+      "alan-watts-game-of-black-and-white",
+      "alan-watts-nonduality",
+      "alan-watts-figure-and-world",
+      "alan-watts-wu-wei",
+      "alan-watts-watercourse-way",
+      "alan-watts-ziran",
+      "alan-watts-useful-emptiness",
+      "alan-watts-chinese-farmer-parable",
+      "alan-watts-zen-just-sitting",
+      "alan-watts-zen-koan",
+      "alan-watts-map-and-territory",
+      "alan-watts-zen-ordinary-life",
+      "alan-watts-attempted-spontaneity",
       "ergodicity",
     ]);
     expect(

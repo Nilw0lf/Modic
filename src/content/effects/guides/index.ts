@@ -14,9 +14,11 @@ import { horizonGuides } from "./horizons";
 import { mosaicGuides } from "./mosaic";
 import { prismGuides } from "./prism";
 import { labGuides } from "@/data/atlas-labs";
+import { wattsGuides } from "./watts";
 
 export const readerGuides: Record<string, ReaderGuide> = {
   ...labGuides,
+  ...wattsGuides,
   ...prismGuides,
   ...mosaicGuides,
   ...horizonGuides,

@@ -1,6 +1,41 @@
 import { categorySchema } from "@/types/catalog";
 export const categories = categorySchema.array().parse([
   {
+    id: "watts",
+    slug: "alan-watts-philosophy",
+    name: "Alan Watts & Philosophy",
+    description:
+      "Explore reversed effort, insecurity, identity, Daoist responsiveness and Zen through Alan Watts’s books and original thought experiments.",
+  },
+  {
+    id: "mathematics",
+    slug: "mathematics-and-numerical-methods",
+    name: "Mathematics & Numerical Methods",
+    description:
+      "Explore derivatives, numerical integration, approximation and equation solving.",
+  },
+  {
+    id: "music",
+    slug: "music-and-acoustics",
+    name: "Music & Acoustics",
+    description:
+      "Compare pitch, physical frequency, tuning ratios and the timing of musical patterns.",
+  },
+  {
+    id: "energy",
+    slug: "energy-and-electricity",
+    name: "Energy & Electricity",
+    description:
+      "Explore electricity demand, generation, storage, financing and engineering trade-offs.",
+  },
+  {
+    id: "demography",
+    slug: "demography-and-population",
+    name: "Demography & Population",
+    description:
+      "Compare cohort sizes, age structure, migration and how rates depend on who is counted.",
+  },
+  {
     id: "chemistry",
     slug: "chemistry-and-materials",
     name: "Chemistry & Materials",

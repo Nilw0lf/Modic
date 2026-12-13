@@ -8,7 +8,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
     "Make sense",
   );
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    82,
+    102,
   );
   await page.getByRole("button", { name: "Learning", exact: true }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(2);
@@ -19,7 +19,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
   await expect(page.getByRole("status")).toHaveText("0 articles");
   await page.getByRole("button", { name: "Reset filters" }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    82,
+    102,
   );
   await page
     .getByRole("searchbox", { name: "Search Insights" })
@@ -36,6 +36,26 @@ test("Insights library filters, searches, resets, and opens an article", async (
 });
 
 for (const slug of [
+  "alan-watts-backwards-law-wisdom-of-insecurity",
+  "alan-watts-the-book-skin-encapsulated-ego-nonduality",
+  "alan-watts-wu-wei-tao-watercourse-way",
+  "alan-watts-way-of-zen-just-sitting-koans",
+  "difference-quotient-riemann-sums-taylor-newton-euler",
+  "sampling-aliasing-decibels-quantization-fourier",
+  "cantilever-deflection-youngs-modulus-euler-buckling",
+  "newtons-law-cooling-latent-heat-heat-pump-cop",
+  "radiometric-half-life-seismic-distance-geology",
+  "spring-neap-tides-coriolis-shallow-water-wave-speed",
+  "escape-velocity-orbital-energy-lunar-phase-angle",
+  "chemical-dilution-limiting-reagent-reaction-quotient-raoult",
+  "standardized-mean-difference-rmse-mae-missing-data",
+  "data-leakage-ridge-calibration-log-loss",
+  "euclidean-algorithm-two-pointer-heap-growth-cost",
+  "consumer-price-index-gdp-deflator-real-wages-participation",
+  "perpetuity-gordon-current-yield-payment-timing",
+  "power-vs-energy-capacity-factor-load-factor-storage",
+  "population-change-migration-age-dependency-cohort",
+  "musical-beats-equal-temperament-cents-polyrhythm",
   "pendulum-spring-circular-motion-compare",
   "rc-time-constant-transformer-heat-transfer",
   "pressure-flow-reynolds-number-pipe-models",
@@ -173,7 +193,7 @@ test("article text and links are present without JavaScript", async ({
   ).toHaveCount(2);
   await page.goto("/insights");
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    82,
+    102,
   );
   await context.close();
 });
