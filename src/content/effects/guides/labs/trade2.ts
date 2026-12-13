@@ -6,8 +6,9 @@ export const sources = [
     url: "https://openstax.org/books/principles-economics-3e/pages/33-introduction-to-international-trade",
   },
   {
-    title: "IMF, Real Exchange Rates",
-    url: "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/real-exchange-rates",
+    title:
+      "An Introduction to International Economics, Exchange Rates and Purchasing Power Parity",
+    url: "https://iie.gmu.edu/wp-content/uploads/2024/12/IIE-IM-CUP-2nd-Edition_ATI.pdf#page=67",
   },
 ];
 export const context = {
