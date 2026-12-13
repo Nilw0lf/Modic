@@ -2,8 +2,8 @@ import { field } from "../lab-definition";
 import { models } from "@/lib/simulations/lab-models/music";
 export const sources = [
   {
-    title: "Open Music Theory, Sound and Pitch",
-    url: "https://viva.pressbooks.pub/openmusictheory/",
+    title: "Open Music Theory, open textbook",
+    url: "https://openmusictheory.github.io/",
   },
   {
     title: "OpenStax University Physics, Volume 1",

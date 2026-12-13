@@ -2,8 +2,8 @@ import { field } from "../lab-definition";
 import { models } from "@/lib/simulations/lab-models/demography";
 export const sources = [
   {
-    title: "United Nations, World Population Prospects methodology",
-    url: "https://population.un.org/wpp/Methodology/",
+    title: "United Nations, World Population Prospects 2024 methodology",
+    url: "https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf",
   },
   {
     title: "NIST Engineering Statistics Handbook",

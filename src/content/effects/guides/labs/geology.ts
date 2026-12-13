@@ -2,8 +2,8 @@ import { field } from "../lab-definition";
 import { models } from "@/lib/simulations/lab-models/geology";
 export const sources = [
   {
-    title: "University of Saskatchewan, Physical Geology",
-    url: "https://openpress.usask.ca/physicalgeology/",
+    title: "USGS, Geologic Time: Radiometric Time Scale",
+    url: "https://pubs.usgs.gov/gip/geotime/radiometric.html",
   },
   {
     title: "OpenStax University Physics, Volume 1",
