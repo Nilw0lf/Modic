@@ -18,6 +18,7 @@ type Brief = Pick<
   checks: string[];
   deep: string;
   tasks: string[];
+  extension?: { title: string; paragraphs: string[] };
 };
 type Activity = AtlasLab | WattsExercise;
 const link = (item: Activity) => `[${item.name}](/effects/${item.id})`;
@@ -29,7 +30,7 @@ export function releaseInsight(
 ): Insight {
   const [first, second, third, fourth, fifth] = activities;
   const [firstSource, secondSource] = sources;
-  const { setup, analysis, checks, deep, tasks, ...article } = brief;
+  const { setup, analysis, checks, deep, tasks, extension, ...article } = brief;
   const guide = (item: Activity) =>
     "readerGuide" in item ? item.readerGuide : wattsGuides[item.id];
   const assumptions = (item: Activity) => item.limitation;
@@ -87,6 +88,7 @@ export function releaseInsight(
           guide(fifth).question.answer,
         ],
       },
+      ...(extension ? [{ ...extension, id: "related-models" }] : []),
       {
         id: "checklist",
         title: "What to check",

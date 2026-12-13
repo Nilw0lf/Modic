@@ -143,6 +143,22 @@ import {
   labs as music,
   context as musicContext,
 } from "@/content/effects/guides/labs/music";
+import {
+  labs as geometry,
+  context as geometryContext,
+} from "@/content/effects/guides/labs/geometry";
+import {
+  labs as queues2,
+  context as queues2Context,
+} from "@/content/effects/guides/labs/queues2";
+import {
+  labs as trade2,
+  context as trade2Context,
+} from "@/content/effects/guides/labs/trade2";
+import {
+  labs as storage,
+  context as storageContext,
+} from "@/content/effects/guides/labs/storage";
 const groups = [
   { key: "calculus", context: calculusContext, labs: calculus },
   { key: "signals", context: signalsContext, labs: signals },
@@ -164,6 +180,10 @@ const groups = [
   { key: "grid", context: gridContext, labs: grid },
   { key: "demography", context: demographyContext, labs: demography },
   { key: "music", context: musicContext, labs: music },
+  { key: "geometry", context: geometryContext, labs: geometry },
+  { key: "queues2", context: queues2Context, labs: queues2 },
+  { key: "trade2", context: trade2Context, labs: trade2 },
+  { key: "storage", context: storageContext, labs: storage },
   { context: motionContext, labs: motion, key: "motion" },
   { context: electricityContext, labs: electricity, key: "electricity" },
   { context: fluidsContext, labs: fluids, key: "fluids" },
@@ -201,6 +221,44 @@ export const labRoutes = groups.flatMap(({ key, labs }) =>
   labs.map((lab) => ({ key, id: lab.id, interpretation: lab.interpretation })),
 );
 const tasks = {
+  "surface-area-volume-scaling":
+    "Double the cube’s side and compare the three changes.",
+  "polygon-circle-approximation":
+    "Double the number of sides and compare the remaining area shortfall.",
+  "vector-projection":
+    "Cross 90° and watch the signed component change direction.",
+  "manhattan-vs-euclidean-distance":
+    "Pin an axis-aligned trip and add a displacement on the other axis.",
+  "parabola-curvature":
+    "Move away from the vertex and compare slope with curvature.",
+  "mm1-queue":
+    "Bring arrivals close to service capacity and compare two waits.",
+  "erlang-b-blocking":
+    "Add a channel at fixed traffic and compare the fraction turned away.",
+  "erlang-c-delay": "Add servers without changing the arrival rate.",
+  "waiting-time-utilization-deterministic":
+    "Hold utilization fixed and compare fixed and variable service times.",
+  "takt-time":
+    "Change demand until the required pace overtakes the workstation.",
+  "terms-of-trade-index":
+    "Raise import and export prices by the same proportion and compare the ratio.",
+  "purchasing-power-parity":
+    "Find the basket price where the market and basket rates agree.",
+  "real-exchange-rate":
+    "Compare a currency move with a change in the domestic basket price.",
+  "trade-balance-accounting":
+    "Keep new exports fixed and change their share of imported inputs.",
+  "simple-tariff-wedge":
+    "Increase the tariff past the peak and observe what happens to revenue.",
+  "b-tree-fanout": "Watch for the fan-out that removes a level from the index.",
+  "bandwidth-delay-product":
+    "Pin a link and double its latency without changing its speed.",
+  "transfer-fixed-overhead":
+    "Compare a small and a large payload on the same link.",
+  "storage-block-fragmentation":
+    "Add one KiB to a file that already fills a block.",
+  "decimal-vs-binary-storage":
+    "Compare both units for the same number of raw bytes.",
   "difference-quotient": "Bring the two samples closer and check what remains.",
   "riemann-sums": "Increase resolution and compare both area estimates.",
   "taylor-approximation-error":

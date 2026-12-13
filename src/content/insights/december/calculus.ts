@@ -1,6 +1,15 @@
 import { releaseInsight } from "./release-insight";
 import { labs, sources } from "@/content/effects/guides/labs/calculus";
 export const insight = releaseInsight(labs, sources, {
+  extension: {
+    title: "From slopes to shapes",
+    paragraphs: [
+      "Use [Parabola Curvature](/effects/parabola-curvature) to separate two local measurements. A parabola’s tangent gets steeper as you move to the right, while its curvature decreases. At the vertex the slope is zero and the curve bends most tightly. If you’re fitting a path for a vehicle, compare the turn radius with its minimum turning radius as well as checking the grade.",
+      "The [Polygon Circle Approximation](/effects/polygon-circle-approximation) gives you a second way to practice convergence. Pin a six-sided polygon, then try twelve and twenty-four sides. Its area still falls short because every chord is inside the unit circle. Use the displayed area shortfall to decide how many sides meet your tolerance.",
+      "Before sampling, check what your quantity measures. [Surface Area to Volume Scaling](/effects/surface-area-volume-scaling) shows why doubling a cube’s side multiplies area by four and volume by eight. That matters when a vessel exchanges heat through its walls while storing it throughout its volume.",
+      "The [Vector Projection](/effects/vector-projection) experiment measures movement along a chosen line. A move past 90° reverses the signed component. [Manhattan and Euclidean Distance](/effects/manhattan-vs-euclidean-distance) asks a different practical question about the whole route. For a three-block-by-four-block trip, a walk restricted to the grid takes seven blocks and a direct diagonal would take five. Decide which movements are available before setting a distance rule.",
+    ],
+  },
   slug: "difference-quotient-riemann-sums-taylor-newton-euler",
   title: "Five Ways Calculus Approximates a Curve",
   topic: "Systems in practice",

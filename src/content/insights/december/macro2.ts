@@ -1,6 +1,14 @@
 import { releaseInsight } from "./release-insight";
 import { labs, sources } from "@/content/effects/guides/labs/macro2";
 export const insight = releaseInsight(labs, sources, {
+  extension: {
+    title: "Read the same price story across a border",
+    paragraphs: [
+      "Start with [Purchasing Power Parity](/effects/purchasing-power-parity). If comparable baskets cost 40 domestic units and 20 foreign units, a basket-implied exchange rate is two domestic units per foreign unit. At a market quote of three, the [Real Exchange Rate](/effects/real-exchange-rate) model puts the foreign basket at 60 domestic units, or 1.5 times the domestic price. Reverse the rate quotation and the algebra must change with it. These baskets are a teaching setup and exclude practical differences in goods and transaction costs.",
+      "Use the [Terms of Trade Index](/effects/terms-of-trade-index) to ask how export prices changed relative to import prices. Hold their base periods fixed and raise both series by the same percentage. The ratio stays fixed while both price levels move. Check quantities separately before interpreting the value of trade.",
+      "In [Trade Balance Accounting](/effects/trade-balance-accounting), a rise of 40 units in gross exports adds only 20 to net exports when half the new sales value requires imports and everything else is held fixed. [A Simple Tariff Wedge](/effects/simple-tariff-wedge) instead lets the number of imported units fall as the per-unit tax rises. Compare the change in invoice price with the change in revenue. For a real policy analysis you would need estimates of demand, substitution, and how much of the tax reaches buyers.",
+    ],
+  },
   slug: "consumer-price-index-gdp-deflator-real-wages-participation",
   title: "How to Read Inflation, Real Wages and Labor-Market Headlines",
   topic: "Markets & incentives",

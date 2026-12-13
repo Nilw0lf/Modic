@@ -2,11 +2,11 @@
 
 An interactive field guide to how the world behaves. Built as an editorial publication, with experiments embedded near the beginning of an idea rather than hidden beneath an article.
 
-The collection includes 549 concepts, 30 categories, 282 thinker profiles, local search, 541 live interactive activities and 102 Insights articles. Eight further experiments are explicitly **planned**. Lessons span perception, learning, finance, game theory, philosophy, algorithms, statistics and natural systems. Each concept includes model assumptions, individually authored field notes, a worked example and contextual readings.
+The collection includes 569 concepts, 30 categories, 282 thinker profiles, local search, 561 live interactive activities and 102 Insights articles. Eight further experiments are explicitly **planned**. Lessons span perception, learning, finance, game theory, philosophy, algorithms, statistics and natural systems. Each concept includes model assumptions, individually authored field notes, a worked example and contextual readings.
 
 The homepage provides Start learning and Surprise me actions. `/learn` contains the original six-stop path, themed five-experiment routes and a catalog-generated searchable glossary. All live experiments have previous/next learning navigation. The header offers a saved light/dark choice, defaulting to light. The site has no accounts, analytics, database, or external search service.
 
-The December expansion adds eighty quantitative activities and twenty Alan Watts thought experiments, with twenty companion articles and learning paths. The Alan Watts category organizes the thought experiments by book and theme. Each experiment links back to readings and its companion article.
+The December expansion adds one hundred quantitative activities and twenty Alan Watts thought experiments, with twenty companion articles and twenty-four learning paths. The Alan Watts category organizes the thought experiments by book and theme. Each experiment links back to readings and its companion article.
 
 ## Run locally
 

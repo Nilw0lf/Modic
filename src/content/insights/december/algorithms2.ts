@@ -1,6 +1,14 @@
 import { releaseInsight } from "./release-insight";
 import { labs, sources } from "@/content/effects/guides/labs/algorithms2";
 export const insight = releaseInsight(labs, sources, {
+  extension: {
+    title: "Count pages, bytes and seconds separately",
+    paragraphs: [
+      "An index can do few comparisons yet wait for several pages to arrive from storage. In [B-Tree Fan-Out](/effects/b-tree-fanout), try increasing the number of children an internal page can hold at fixed key count. Watch for a drop in the modeled page count. The result assumes packed pages. In a live index, observed occupancy, caching, and page size affect how many reads reach disk.",
+      "Use [Storage Block Fragmentation](/effects/storage-block-fragmentation) to compare a four-KiB file with a five-KiB file on a system allocating four-KiB blocks. The extra KiB needs a whole additional block under this model. That accounting is separate from [Decimal vs Binary Storage](/effects/decimal-vs-binary-storage), where changing GB to GiB reports the same physical byte count in a different unit.",
+      "On a network, [Bandwidth-Delay Product](/effects/bandwidth-delay-product) estimates how many bytes need to be in flight to fill a link while confirmations are outstanding. At 100 Mbps and a 20 ms round trip, that is 250 kB. Try doubling the round trip and check what happens to the in-flight requirement. [Transfer Fixed Overhead](/effects/transfer-fixed-overhead) adds a separate start-up cost. Compare small and large payloads at the same steady rate to decide when batching would make the most difference in the fictional transfer.",
+    ],
+  },
   slug: "euclidean-algorithm-two-pointer-heap-growth-cost",
   title: "Five Small Algorithm Traces That Reveal Where the Work Goes",
   topic: "Systems in practice",

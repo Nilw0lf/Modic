@@ -39,6 +39,10 @@ import { models as bonds2 } from "@/lib/simulations/lab-models/bonds2";
 import { models as grid } from "@/lib/simulations/lab-models/grid";
 import { models as demography } from "@/lib/simulations/lab-models/demography";
 import { models as music } from "@/lib/simulations/lab-models/music";
+import { models as geometry } from "@/lib/simulations/lab-models/geometry";
+import { models as queues2 } from "@/lib/simulations/lab-models/queues2";
+import { models as trade2 } from "@/lib/simulations/lab-models/trade2";
+import { models as storage } from "@/lib/simulations/lab-models/storage";
 import {
   wattsExercises,
   wattsCollections,
@@ -61,6 +65,10 @@ const models = {
   ...grid,
   ...demography,
   ...music,
+  ...geometry,
+  ...queues2,
+  ...trade2,
+  ...storage,
   ...motion,
   ...electricity,
   ...fluids,
@@ -85,7 +93,7 @@ const models = {
 describe("interactive quantitative models", () => {
   it("links each model and guide to a five-stop path and a companion article", () => {
     const slugs = labEntries.map((entry) => entry.id).sort();
-    expect(slugs).toHaveLength(180);
+    expect(slugs).toHaveLength(200);
     expect(Object.keys(models).sort()).toEqual(slugs);
     expect(Object.keys(labGuides).sort()).toEqual(slugs);
     expect(labCollections.flatMap((path) => path.slugs).sort()).toEqual(slugs);
