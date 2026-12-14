@@ -1,3 +1,5 @@
+import { experimentPreviews } from "@/lib/seo/experiment-previews";
+import { challenges } from "@/content/effects/guides/challenges";
 import { notFound } from "next/navigation";
 import { effects, getEffect } from "@/lib/catalog";
 import { getArticle } from "@/lib/content";
@@ -12,10 +14,16 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const effect = getEffect((await params).slug);
+  const preview = effect && experimentPreviews[effect.slug];
+  const challenge = effect && challenges.find((r) => r.id === effect.slug);
   return effect
     ? pageMetadata(
-        effect.name,
-        getArticle(effect.slug).readerGuide.definition,
+        preview?.title ?? effect.name,
+        preview?.description ??
+          (challenge
+            ? challenge.prompt +
+              " Play 10 rounds with hints and explained answers."
+            : getArticle(effect.slug).readerGuide.definition),
         `/effects/${effect.slug}`,
       )
     : {};

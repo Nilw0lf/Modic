@@ -1,9 +1,11 @@
+import { challengeCollections } from "@/content/effects/guides/challenges";
 import { catalogExperiments } from "./expansion";
 import { prismRows } from "./prism-expansion";
 import { labCollections } from "./atlas-labs";
 import { wattsCollections } from "@/content/effects/guides/watts";
 
 export const learningCollections = [
+  ...challengeCollections,
   ...labCollections,
   ...wattsCollections,
   ...[

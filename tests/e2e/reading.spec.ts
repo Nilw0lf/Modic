@@ -1,6 +1,16 @@
 import { test, expect } from "@playwright/test";
 
 for (const slug of [
+  "first-price-auction-game",
+  "takeaway-game-strategy",
+  "bertrand-price-game",
+  "two-dice-probability-quiz",
+  "six-degrees-of-separation-puzzle",
+  "free-trial-break-even-quiz",
+  "simpsons-paradox-admissions-puzzle",
+  "water-jug-challenge-with-two-jugs",
+  "rebound-effect-energy-game",
+  "plurality-vs-majority-election-game",
   "unit-price-per-100-grams",
   "round-cake-pan-conversion",
   "travel-time-savings",

@@ -2,7 +2,7 @@
 
 An interactive field guide to how the world behaves. Built as an editorial publication, with experiments embedded near the beginning of an idea rather than hidden beneath an article.
 
-The collection includes 769 concepts, 30 categories, 282 thinker profiles, local search, 761 live interactive activities and 122 Insights articles. Eight further experiments are explicitly **planned**. Lessons span perception, learning, finance, game theory, philosophy, algorithms, statistics and natural systems. Each concept includes model assumptions, individually authored field notes, a worked example and contextual readings.
+The collection includes 869 concepts, 30 categories, 282 thinker profiles, local search, 861 live interactive activities and 122 Insights articles. Eight further experiments are explicitly **planned**. Lessons span perception, learning, finance, game theory, philosophy, algorithms, statistics and natural systems. Each concept includes model assumptions, individually authored field notes, a worked example and contextual readings.
 
 The homepage provides Start learning and Surprise me actions. `/learn` contains the original six-stop path, themed five-experiment routes and a catalog-generated searchable glossary. All live experiments have previous/next learning navigation. The header offers a saved light/dark choice, defaulting to light. The site has no accounts, analytics, database, or external search service.
 

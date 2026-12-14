@@ -1,3 +1,5 @@
+import ChallengeGame from "./ChallengeGame";
+import { challengeGroups } from "@/content/effects/guides/challenges";
 import EverydayPrediction from "./EverydayPrediction";
 import { everydayCases } from "@/content/effects/guides/everyday";
 import dynamic from "next/dynamic";
@@ -80,6 +82,16 @@ export const simulations: Record<string, ComponentType> = {
         return <EverydayPrediction id={item.id} key={item.id} />;
       },
     ]),
+  ),
+  ...Object.fromEntries(
+    challengeGroups.flatMap((group) =>
+      group.rounds.map((round, start) => [
+        round.id,
+        function Challenge() {
+          return <ChallengeGame key={round.id} group={group} start={start} />;
+        },
+      ]),
+    ),
   ),
   ...atlasLabSimulations,
   ...Object.fromEntries(
