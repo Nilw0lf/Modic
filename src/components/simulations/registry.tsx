@@ -1,3 +1,5 @@
+import EverydayPrediction from "./EverydayPrediction";
+import { everydayCases } from "@/content/effects/guides/everyday";
 import dynamic from "next/dynamic";
 import type { ComponentType } from "react";
 import { atlasLabSimulations } from "./atlas-lab-registry";
@@ -71,6 +73,14 @@ const EverydayExperiment = dynamic(
   },
 );
 export const simulations: Record<string, ComponentType> = {
+  ...Object.fromEntries(
+    everydayCases.map((item) => [
+      item.id,
+      function Prediction() {
+        return <EverydayPrediction id={item.id} key={item.id} />;
+      },
+    ]),
+  ),
   ...atlasLabSimulations,
   ...Object.fromEntries(
     wattsExercises.map((exercise) => [

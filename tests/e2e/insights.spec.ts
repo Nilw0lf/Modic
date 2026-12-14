@@ -8,7 +8,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
     "Make sense",
   );
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    102,
+    122,
   );
   await page.getByRole("button", { name: "Learning", exact: true }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(2);
@@ -19,7 +19,7 @@ test("Insights library filters, searches, resets, and opens an article", async (
   await expect(page.getByRole("status")).toHaveText("0 articles");
   await page.getByRole("button", { name: "Reset filters" }).click();
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    102,
+    122,
   );
   await page
     .getByRole("searchbox", { name: "Search Insights" })
@@ -36,6 +36,26 @@ test("Insights library filters, searches, resets, and opens an article", async (
 });
 
 for (const slug of [
+  "how-to-compare-supermarket-deals-when-pack-sizes-change",
+  "how-to-scale-a-recipe-without-running-out-of-food",
+  "why-a-faster-commute-saves-fewer-minutes-than-you-expect",
+  "how-many-plants-fit-in-a-raised-bed-with-room-to-grow",
+  "why-photos-look-blurry-after-cropping-and-printing",
+  "how-to-match-a-song-to-a-video-without-cutting-the-last-beat",
+  "how-much-rainwater-can-a-roof-collect-in-one-storm",
+  "how-likely-is-a-comeback-when-a-team-is-behind",
+  "how-long-should-a-speech-be-for-a-five-minute-slot",
+  "how-to-plan-a-party-when-you-are-unsure-who-will-show-up",
+  "how-much-paint-and-flooring-do-you-need-for-a-room",
+  "how-to-tell-whether-a-board-game-is-fair",
+  "how-to-spot-misleading-percentages-in-news-stories",
+  "how-shadows-daylight-and-distance-reveal-the-scale-of-the-sky",
+  "how-to-resize-a-knitting-pattern-and-still-get-the-right-fit",
+  "how-to-read-an-electricity-bill-when-daily-habits-change",
+  "how-to-read-a-trail-map-and-estimate-walking-distance",
+  "how-to-price-handmade-goods-for-a-weekend-market",
+  "how-to-count-wildlife-without-counting-the-same-sighting-twice",
+  "why-the-same-design-looks-different-on-a-phone",
   "alan-watts-backwards-law-wisdom-of-insecurity",
   "alan-watts-the-book-skin-encapsulated-ego-nonduality",
   "alan-watts-wu-wei-tao-watercourse-way",
@@ -193,7 +213,7 @@ test("article text and links are present without JavaScript", async ({
   ).toHaveCount(2);
   await page.goto("/insights");
   await expect(page.locator(".insight-directory .insight-card")).toHaveCount(
-    102,
+    122,
   );
   await context.close();
 });

@@ -1,3 +1,4 @@
+import { everydayInsights } from "./everyday-topics";
 import { workAndAi } from "./work-and-ai";
 import { everydayDecisions } from "./everyday-decisions";
 import { uncertainty } from "./uncertainty";
@@ -22,6 +23,7 @@ import { prismEconomy } from "./prism-economy";
 import { prismSociety } from "./prism-society";
 
 export const insights: Insight[] = [
+  ...everydayInsights,
   ...decemberInsights,
   ...labInsights,
   ...prismNature,

@@ -1,3 +1,4 @@
+import { everydayEntries } from "@/content/effects/guides/everyday";
 import type { Effect, Thinker } from "@/types/catalog";
 import { strategyEntries, strategyThinkers } from "./strategy-expansion";
 import { playEntries, playThinkers } from "./play-expansion";
@@ -675,6 +676,7 @@ export const catalogExperiments = [
   ...horizonEntries,
   ...mosaicEntries,
   ...prismEntries,
+  ...everydayEntries,
   ...labEntries,
   ...wattsEntries,
 ];
