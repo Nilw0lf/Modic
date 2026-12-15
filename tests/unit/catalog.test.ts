@@ -14,8 +14,8 @@ import { simulations } from "@/components/simulations/registry";
 describe("catalog", () => {
   it("validates unique identifiers and all relationship references", () => {
     expect(validateCatalog()).toBe(true);
-    expect(effects).toHaveLength(869);
-    expect(effects.filter((e) => e.status === "live")).toHaveLength(861);
+    expect(effects).toHaveLength(1119);
+    expect(effects.filter((e) => e.status === "live")).toHaveLength(1111);
   });
   it("rejects invalid statuses, missing categories, and relationship types", () => {
     expect(
@@ -84,7 +84,7 @@ describe("local search", () => {
     expect(search("Gambler's")).toEqual(["gamblers-fallacy", "ruin"]);
   });
   it("handles empty and unmatched searches", () => {
-    expect(search("   ")).toHaveLength(869);
+    expect(search("   ")).toHaveLength(1119);
     expect(search("zzzzzz")).toEqual([]);
   });
 });

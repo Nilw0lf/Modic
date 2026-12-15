@@ -1,3 +1,4 @@
+import { playbookCollections } from "@/content/effects/guides/playbooks";
 import { challengeCollections } from "@/content/effects/guides/challenges";
 import { catalogExperiments } from "./expansion";
 import { prismRows } from "./prism-expansion";
@@ -5,6 +6,7 @@ import { labCollections } from "./atlas-labs";
 import { wattsCollections } from "@/content/effects/guides/watts";
 
 export const learningCollections = [
+  ...playbookCollections,
   ...challengeCollections,
   ...labCollections,
   ...wattsCollections,

@@ -1,6 +1,8 @@
 import { test, expect } from "@playwright/test";
 
 for (const slug of [
+  "second-price-auction-surplus",
+  "bus-waiting-time-paradox",
   "first-price-auction-game",
   "takeaway-game-strategy",
   "bertrand-price-game",

@@ -1,3 +1,4 @@
+import { playbookGuides } from "@/content/effects/guides/playbooks";
 import { challengeGuides } from "@/content/effects/guides/challenges";
 import { everydayGuides } from "@/content/effects/guides/everyday";
 import { coreGuides } from "./core";
@@ -19,6 +20,7 @@ import { labGuides } from "@/data/atlas-labs";
 import { wattsGuides } from "./watts";
 
 export const readerGuides: Record<string, ReaderGuide> = {
+  ...playbookGuides,
   ...challengeGuides,
   ...everydayGuides,
   ...labGuides,

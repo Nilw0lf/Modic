@@ -11,12 +11,14 @@ export default function AtlasLab({
   name,
   question,
   interpretation,
+  target,
   limitation,
 }: {
   model: LabModel;
   name: string;
   question: string;
   interpretation: string;
+  target?: number;
   limitation: string;
 }) {
   const defaults = model.dials.map((dial) => dial[3]);
@@ -85,6 +87,18 @@ export default function AtlasLab({
             }
           />
         ))}
+        {target !== undefined && (
+          <div role="status" className="prism-panel">
+            <strong>Goal · {labValue(target)}</strong>
+            <p>
+              {labValue(results[0][1]) === labValue(target)
+                ? "Target reached! Try another setting and compare."
+                : results[0][1] < target
+                  ? "Your result is below the goal."
+                  : "Your result is above the goal."}
+            </p>
+          </div>
+        )}
         <Actions>
           <button type="button" onClick={() => setComparison([...values])}>
             Pin current result

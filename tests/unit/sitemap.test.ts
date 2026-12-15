@@ -51,6 +51,7 @@ describe("production sitemap", () => {
     expect(generateStaticParams()).toEqual([
       { file: "pages.xml" },
       { file: "effects.xml" },
+      { file: "effects-2.xml" },
       { file: "categories.xml" },
       { file: "thinkers.xml" },
       { file: "insights.xml" },
@@ -70,7 +71,7 @@ describe("production sitemap", () => {
         [...body.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]),
       ).toEqual(group.entries.map((entry) => entry.url));
     }
-    for (const file of ["unknown.xml", "effects-2.xml", "effects.xml.xml"])
+    for (const file of ["unknown.xml", "effects-3.xml", "effects.xml.xml"])
       expect(
         (await childSitemap(request, { params: Promise.resolve({ file }) }))
           .status,

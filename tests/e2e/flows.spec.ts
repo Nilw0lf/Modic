@@ -6,9 +6,9 @@ test("home, local search, category filters, and empty recovery", async ({
   await expect(
     page.getByRole("heading", { name: "See how the world behaves." }),
   ).toBeVisible();
-  await expect(page.locator(".effect-card")).toHaveCount(869);
+  await expect(page.locator(".effect-card")).toHaveCount(1119);
   await page.getByRole("button", { name: "Game Theory", exact: true }).click();
-  await expect(page.locator(".effect-card")).toHaveCount(93);
+  await expect(page.locator(".effect-card")).toHaveCount(183);
   await expect(
     page.getByRole("heading", { name: "Prisoner’s Dilemma", exact: true }),
   ).toBeVisible();
@@ -20,7 +20,7 @@ test("home, local search, category filters, and empty recovery", async ({
     page.getByRole("heading", { name: "No effects found." }),
   ).toBeVisible();
   await page.getByRole("button", { name: "Clear search and filters" }).click();
-  await expect(page.locator(".effect-card")).toHaveCount(869);
+  await expect(page.locator(".effect-card")).toHaveCount(1119);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,

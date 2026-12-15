@@ -1,3 +1,5 @@
+import PlaybookGame from "./PlaybookGame";
+import { cases } from "@/content/effects/guides/playbooks/models";
 import ChallengeGame from "./ChallengeGame";
 import { challengeGroups } from "@/content/effects/guides/challenges";
 import EverydayPrediction from "./EverydayPrediction";
@@ -92,6 +94,14 @@ export const simulations: Record<string, ComponentType> = {
         },
       ]),
     ),
+  ),
+  ...Object.fromEntries(
+    cases.map(({ id }) => [
+      id,
+      function TargetGame() {
+        return <PlaybookGame key={id} id={id} />;
+      },
+    ]),
   ),
   ...atlasLabSimulations,
   ...Object.fromEntries(

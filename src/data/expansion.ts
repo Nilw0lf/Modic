@@ -1,3 +1,4 @@
+import { playbookEntries } from "@/content/effects/guides/playbooks";
 import { challengeEntries } from "@/content/effects/guides/challenges";
 import { everydayEntries } from "@/content/effects/guides/everyday";
 import type { Effect, Thinker } from "@/types/catalog";
@@ -677,6 +678,7 @@ export const catalogExperiments = [
   ...horizonEntries,
   ...mosaicEntries,
   ...prismEntries,
+  ...playbookEntries,
   ...challengeEntries,
   ...everydayEntries,
   ...labEntries,
